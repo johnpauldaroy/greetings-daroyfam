@@ -5,24 +5,20 @@ const BURST_LIFETIME = 1400;
 
 const photos = [
   {
-    src: '/453011395_468493805958327_3683431124508147886_n.jpg',
+    src: '/661a9c9f-89ea-463c-a636-32ae976c08e8.jfif',
     alt: 'ICT team member sitting outdoors',
   },
   {
-    src: '/509357511_1781006582450261_2177714865220065087_n.jpg',
+    src: '/66a5475f-e5ae-4e53-9108-359494ba7f5d.jfif',
     alt: 'ICT team member smiling indoors',
   },
   {
-    src: '/520943236_2185592215235152_4158265410574604132_n.jpg',
+    src: '/75c532a0-2473-452e-bb5a-95c72eeb0c53.jfif',
     alt: 'ICT team member in graduation attire',
   },
   {
-    src: '/75302642_3156641784405981_3099963530028253184_n.jpg',
+    src: '/f5e11412-cdca-4317-95bc-48cbc11331d0.jfif',
     alt: 'ICT team member on a scenic balcony',
-  },
-  {
-    src: '/497590079_24372574748995942_165542481813090134_n.jpg',
-    alt: 'ICT team member portrait',
   },
 ];
 
@@ -129,7 +125,7 @@ function App() {
           />
         ))}
         <div className="content">
-          <p className="eyebrow">Greetings from ICT Department</p>
+          <p className="eyebrow">Greetings from Daroy Family</p>
           <h1 className="title">Happy New Year {nextYear}</h1>
           <p className="subtitle">
             Wishing you bright ideas, bold goals, and a year of shared success.
@@ -137,7 +133,7 @@ function App() {
           <div className="actions">
             <div className="button-row">
               <button className="launch-button" onClick={handleLaunch}>
-                Launch Firework
+                Launch Fireworks
               </button>
             </div>
             <span className="hint">Tap or click the sky to celebrate.</span>
@@ -164,7 +160,7 @@ function App() {
                 ))}
               </div>
               <div className="modal-content">
-                <p className="gallery-title">ICT Team</p>
+                <p className="gallery-title">Daroy Family</p>
                 <div className="gallery-grid">
                   {photos.map((photo) => (
                     <figure key={`modal-${photo.src}`} className="photo-card">
